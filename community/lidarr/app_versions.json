@@ -39,7 +39,7 @@
             "home": "https://github.com/Lidarr/Lidarr",
             "icon": "https://media.sys.truenas.net/apps/lidarr/icons/icon.png",
             "sources": [
-                "https://github.com/onedr0p/containers/tree/main/apps/lidarr",
+                "https://github.com/elfhosted/containers/tree/main/apps/lidarr",
                 "https://github.com/truenas/charts/tree/master/community/lidarr",
                 "https://github.com/Lidarr/Lidarr"
             ],
@@ -168,7 +168,7 @@
                                 "description": "The user id that Lidarr will run as.",
                                 "schema": {
                                     "type": "int",
-                                    "min": 2,
+                                    "min": 0,
                                     "default": 568,
                                     "required": true
                                 }
@@ -179,7 +179,7 @@
                                 "description": "The group id that Lidarr will run as.",
                                 "schema": {
                                     "type": "int",
-                                    "min": 2,
+                                    "min": 0,
                                     "default": 568,
                                     "required": true
                                 }
